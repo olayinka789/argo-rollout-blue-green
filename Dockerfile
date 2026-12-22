@@ -1,5 +1,7 @@
 FROM nginxinc/nginx-unprivileged:1.27-alpine
 
+LABEL org.opencontainers.image.source="https://github.com/olayinka789/argo-rollout"
+
 ARG APP_VERSION=v1
 ARG APP_COLOR=blue
 
